@@ -23,7 +23,7 @@ I actively contribute to various open source projects, always eager to learn and
 ---
 
 ## 🚀 Projects
-- **TaiyaariOnline:** TaiyaariOnline is an exam-prep app I built with my team. It answers questions about uploaded study materials and generates practice quizzes. The backend uses FastAPI and PostgreSQL and runs on AWS, with Docker and GitHub Actions for deployment. [Project walkthrough](https://www.linkedin.com/posts/navneet-yadav-dev_generativeai-rag-openai-activity-7484240091637514240-2sXy).
+- **TaiyaariOnline:** TaiyaariOnline is an exam-prep app I built with my team. It answers questions about uploaded study materials and generates practice quizzes. The backend uses FastAPI and PostgreSQL and runs on AWS, with Docker and GitHub Actions for deployment. [Live demo](https://www.taiyaarionline.in/).
 
 - **Airbnb Clone:**
   - A full-stack application built with React.js and Firebase.
