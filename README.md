@@ -1,6 +1,6 @@
 # 👋 Hi there! I'm Navneet Yadav
 
-Welcome to my GitHub profile! I'm a passionate software developer and a final-year student (2021-2025 batch) at GL Bajaj Institute of Management and Technology with a keen interest in open source contributions.
+I build Python backends and AI-powered web apps.
 
 ---
 
@@ -23,6 +23,8 @@ I actively contribute to various open source projects, always eager to learn and
 ---
 
 ## 🚀 Projects
+- **TaiyaariOnline:** TaiyaariOnline is an exam-prep app I built with my team. It answers questions about uploaded study materials and generates practice quizzes. The backend uses FastAPI and PostgreSQL and runs on AWS, with Docker and GitHub Actions for deployment. [Project walkthrough](https://www.linkedin.com/posts/navneet-yadav-dev_generativeai-rag-openai-activity-7484240091637514240-2sXy).
+
 - **Airbnb Clone:**
   - A full-stack application built with React.js and Firebase.
   - Features: Authentication, payment gateway integration (coming soon), and signup functionality.
